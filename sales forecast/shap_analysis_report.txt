@@ -1,0 +1,13 @@
+==========================================================================================
+SHAP ANALYSIS REPORT - SALES FORECAST WITH LAG FEATURES
+==========================================================================================
+
+Lag_Feature  Mean_Abs_SHAP  Mean_SHAP  Importance_Rank Impact_Direction
+      lag_5      37.414047   8.323576                1         Positive
+      lag_2      30.105631   7.090556                2         Positive
+      lag_1      26.840916   3.966289                3         Positive
+      lag_3      25.923162   3.211902                4         Positive
+      lag_4      25.084080   4.699888                5         Positive
+
+Top Feature: lag_5
+Mean Absolute SHAP: 37.4140
